@@ -573,6 +573,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Rohan-Codes702/LeetCode-Problem-Soutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Rohan-Codes702/LeetCode-Problem-Soutions/tree/master/0162-find-peak-element) |
 | [0222-count-complete-tree-nodes](https://github.com/Rohan-Codes702/LeetCode-Problem-Soutions/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/Rohan-Codes702/LeetCode-Problem-Soutions/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/Rohan-Codes702/LeetCode-Problem-Soutions/tree/master/0287-find-the-duplicate-number) |
 | [0374-guess-number-higher-or-lower](https://github.com/Rohan-Codes702/LeetCode-Problem-Soutions/tree/master/0374-guess-number-higher-or-lower) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Rohan-Codes702/LeetCode-Problem-Soutions/tree/master/0540-single-element-in-a-sorted-array) |
@@ -1036,6 +1037,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Rohan-Codes702/LeetCode-Problem-Soutions/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/Rohan-Codes702/LeetCode-Problem-Soutions/tree/master/0374-guess-number-higher-or-lower) |
 ## Trie
 |  |
